@@ -1,4 +1,4 @@
-# 🚤 Boat Sales Data Analysis Using MySQL
+#  Boat Sales Data Analysis Using MySQL
 
 ## 📌 Project Overview
 
