@@ -1,0 +1,380 @@
+﻿product_id,product_name,brand,category,sub_category,price
+1,Pro Speed Boats Model 001,WaveRider,Boats,Speed Boats,141833.15
+2,Pro Outboard Engines Model 002,BlueWave,Engines,Outboard Engines,111354.29
+3,Elite Fish Finders Model 003,AquaMarine,Navigation,Fish Finders,12681.8
+4,Advanced Life Jackets Model 004,WaveRider,Safety,Life Jackets,114170.01
+5,Compact Reels Model 005,CoastalCraft,Fishing,Reels,25993.99
+6,Classic Marine Lights Model 006,MarinaTech,Accessories,Marine Lights,124210.39
+7,Advanced Fishing Boats Model 007,BlueWave,Boats,Fishing Boats,143544.44
+8,Elite Electric Engines Model 008,AquaMarine,Engines,Electric Engines,58329.38
+9,Premium Fish Finders Model 009,Nautica,Navigation,Fish Finders,17647.79
+10,Compact Life Rafts Model 010,WaveRider,Safety,Life Rafts,121997.98
+11,Premium Rods Model 011,BlueWave,Fishing,Rods,81987.79
+12,Premium Covers Model 012,CoastalCraft,Accessories,Covers,86397.59
+13,Elite Speed Boats Model 013,BlueWave,Boats,Speed Boats,43818.62
+14,Classic Inboard Engines Model 014,AquaMarine,Engines,Inboard Engines,6959.51
+15,Elite GPS Model 015,WaveRider,Navigation,GPS,107622.63
+16,Classic Life Jackets Model 016,OceanPro,Safety,Life Jackets,80861.89
+17,Premium Rods Model 017,Nautica,Fishing,Rods,106484.73
+18,Compact Anchors Model 018,Nautica,Accessories,Anchors,7379.69
+19,Classic Sailboats Model 019,OceanPro,Boats,Sailboats,86898.44
+20,Advanced Inboard Engines Model 020,OceanPro,Engines,Inboard Engines,98024.86
+21,Advanced GPS Model 021,WaveRider,Navigation,GPS,11960.25
+22,Elite Life Rafts Model 022,WaveRider,Safety,Life Rafts,42547.07
+23,Classic Tackle Model 023,SeaQuest,Fishing,Tackle,87670.73
+24,Compact Anchors Model 024,WaveRider,Accessories,Anchors,30374.24
+25,Classic Fishing Boats Model 025,OceanPro,Boats,Fishing Boats,102489.56
+26,Classic Electric Engines Model 026,CoastalCraft,Engines,Electric Engines,64478.87
+27,Compact GPS Model 027,Nautica,Navigation,GPS,29416.85
+28,Pro Safety Kits Model 028,WaveRider,Safety,Safety Kits,102504.54
+29,Pro Tackle Model 029,AquaMarine,Fishing,Tackle,84654.64
+30,Advanced Covers Model 030,BlueWave,Accessories,Covers,72425.29
+31,Advanced Fishing Boats Model 031,WaveRider,Boats,Fishing Boats,5934.71
+32,Pro Inboard Engines Model 032,BlueWave,Engines,Inboard Engines,51118.53
+33,Elite GPS Model 033,Nautica,Navigation,GPS,90344.54
+34,Compact Life Rafts Model 034,SeaQuest,Safety,Life Rafts,33012.8
+35,Compact Reels Model 035,BlueWave,Fishing,Reels,66815.44
+36,Advanced Anchors Model 036,WaveRider,Accessories,Anchors,133874.82
+37,Compact Fishing Boats Model 037,BlueWave,Boats,Fishing Boats,89231.71
+38,Premium Inboard Engines Model 038,SeaQuest,Engines,Inboard Engines,99703.0
+39,Classic Radars Model 039,AquaMarine,Navigation,Radars,46132.29
+40,Advanced Life Jackets Model 040,CoastalCraft,Safety,Life Jackets,7638.86
+41,Pro Reels Model 041,SeaQuest,Fishing,Reels,115513.55
+42,Premium Marine Lights Model 042,BlueWave,Accessories,Marine Lights,122058.07
+43,Advanced Fishing Boats Model 043,CoastalCraft,Boats,Fishing Boats,27772.61
+44,Classic Inboard Engines Model 044,SeaQuest,Engines,Inboard Engines,116047.81
+45,Elite Radars Model 045,BlueWave,Navigation,Radars,137330.24
+46,Compact Safety Kits Model 046,WaveRider,Safety,Safety Kits,16047.95
+47,Classic Reels Model 047,BlueWave,Fishing,Reels,119159.09
+48,Classic Marine Lights Model 048,CoastalCraft,Accessories,Marine Lights,26951.26
+49,Compact Pontoon Boats Model 049,WaveRider,Boats,Pontoon Boats,27185.54
+50,Advanced Electric Engines Model 050,AquaMarine,Engines,Electric Engines,74048.5
+51,Elite GPS Model 051,SeaQuest,Navigation,GPS,85979.25
+52,Advanced Life Jackets Model 052,WaveRider,Safety,Life Jackets,49708.63
+53,Elite Rods Model 053,SeaQuest,Fishing,Rods,6714.6
+54,Elite Anchors Model 054,OceanPro,Accessories,Anchors,28937.64
+55,Premium Speed Boats Model 055,BlueWave,Boats,Speed Boats,33028.28
+56,Advanced Outboard Engines Model 056,SeaQuest,Engines,Outboard Engines,37787.42
+57,Elite GPS Model 057,OceanPro,Navigation,GPS,125915.1
+58,Compact Life Jackets Model 058,BlueWave,Safety,Life Jackets,92233.91
+59,Compact Reels Model 059,Nautica,Fishing,Reels,144113.37
+60,Classic Covers Model 060,MarinaTech,Accessories,Covers,86387.77
+61,Compact Speed Boats Model 061,Nautica,Boats,Speed Boats,33253.57
+62,Compact Electric Engines Model 062,AquaMarine,Engines,Electric Engines,118155.4
+63,Pro Radars Model 063,SeaQuest,Navigation,Radars,63687.36
+64,Compact Safety Kits Model 064,Nautica,Safety,Safety Kits,89399.63
+65,Premium Tackle Model 065,AquaMarine,Fishing,Tackle,149821.84
+66,Compact Covers Model 066,BlueWave,Accessories,Covers,59474.71
+67,Classic Speed Boats Model 067,AquaMarine,Boats,Speed Boats,125360.42
+68,Advanced Electric Engines Model 068,Nautica,Engines,Electric Engines,53272.57
+69,Premium Radars Model 069,WaveRider,Navigation,Radars,49671.88
+70,Premium Safety Kits Model 070,AquaMarine,Safety,Safety Kits,31947.06
+71,Pro Rods Model 071,CoastalCraft,Fishing,Rods,57286.27
+72,Pro Anchors Model 072,SeaQuest,Accessories,Anchors,37885.56
+73,Pro Sailboats Model 073,WaveRider,Boats,Sailboats,74941.28
+74,Pro Inboard Engines Model 074,BlueWave,Engines,Inboard Engines,45685.23
+75,Premium Fish Finders Model 075,SeaQuest,Navigation,Fish Finders,35964.66
+76,Classic Life Rafts Model 076,MarinaTech,Safety,Life Rafts,9345.49
+77,Classic Reels Model 077,SeaQuest,Fishing,Reels,23008.96
+78,Pro Covers Model 078,Nautica,Accessories,Covers,120889.82
+79,Compact Pontoon Boats Model 079,MarinaTech,Boats,Pontoon Boats,119360.06
+80,Premium Electric Engines Model 080,WaveRider,Engines,Electric Engines,116020.67
+81,Elite Radars Model 081,BlueWave,Navigation,Radars,7183.4
+82,Elite Safety Kits Model 082,OceanPro,Safety,Safety Kits,26859.96
+83,Classic Reels Model 083,MarinaTech,Fishing,Reels,116286.09
+84,Compact Covers Model 084,MarinaTech,Accessories,Covers,63903.93
+85,Advanced Sailboats Model 085,BlueWave,Boats,Sailboats,33511.64
+86,Classic Outboard Engines Model 086,AquaMarine,Engines,Outboard Engines,71979.26
+87,Advanced Radars Model 087,SeaQuest,Navigation,Radars,111554.93
+88,Premium Safety Kits Model 088,CoastalCraft,Safety,Safety Kits,107993.37
+89,Pro Rods Model 089,WaveRider,Fishing,Rods,103229.49
+90,Advanced Covers Model 090,CoastalCraft,Accessories,Covers,114415.81
+91,Elite Sailboats Model 091,WaveRider,Boats,Sailboats,128184.01
+92,Premium Outboard Engines Model 092,MarinaTech,Engines,Outboard Engines,41564.74
+93,Advanced Fish Finders Model 093,BlueWave,Navigation,Fish Finders,31840.4
+94,Compact Life Rafts Model 094,Nautica,Safety,Life Rafts,139826.98
+95,Compact Rods Model 095,WaveRider,Fishing,Rods,69848.5
+96,Classic Anchors Model 096,AquaMarine,Accessories,Anchors,117991.68
+97,Premium Pontoon Boats Model 097,Nautica,Boats,Pontoon Boats,138074.01
+98,Advanced Inboard Engines Model 098,AquaMarine,Engines,Inboard Engines,58044.05
+99,Elite Fish Finders Model 099,OceanPro,Navigation,Fish Finders,101171.56
+100,Elite Safety Kits Model 100,OceanPro,Safety,Safety Kits,123854.72
+101,Classic Rods Model 101,SeaQuest,Fishing,Rods,81440.9
+102,Compact Anchors Model 102,WaveRider,Accessories,Anchors,144574.19
+103,Compact Speed Boats Model 103,SeaQuest,Boats,Speed Boats,68680.04
+104,Elite Outboard Engines Model 104,WaveRider,Engines,Outboard Engines,59695.72
+105,Pro Radars Model 105,CoastalCraft,Navigation,Radars,76922.24
+106,Classic Safety Kits Model 106,BlueWave,Safety,Safety Kits,18169.13
+107,Compact Rods Model 107,SeaQuest,Fishing,Rods,109620.89
+108,Premium Covers Model 108,MarinaTech,Accessories,Covers,13762.4
+109,Pro Fishing Boats Model 109,BlueWave,Boats,Fishing Boats,38582.6
+110,Premium Inboard Engines Model 110,AquaMarine,Engines,Inboard Engines,65904.24
+111,Pro Radars Model 111,CoastalCraft,Navigation,Radars,49331.21
+112,Compact Life Jackets Model 112,BlueWave,Safety,Life Jackets,18261.19
+113,Pro Reels Model 113,OceanPro,Fishing,Reels,49966.55
+114,Premium Covers Model 114,Nautica,Accessories,Covers,44877.59
+115,Elite Fishing Boats Model 115,CoastalCraft,Boats,Fishing Boats,48850.33
+116,Classic Outboard Engines Model 116,BlueWave,Engines,Outboard Engines,42156.06
+117,Pro Radars Model 117,AquaMarine,Navigation,Radars,39204.14
+118,Compact Life Rafts Model 118,OceanPro,Safety,Life Rafts,130985.56
+119,Elite Reels Model 119,CoastalCraft,Fishing,Reels,56801.13
+120,Pro Covers Model 120,SeaQuest,Accessories,Covers,25467.25
+121,Elite Sailboats Model 121,WaveRider,Boats,Sailboats,36824.45
+122,Advanced Inboard Engines Model 122,WaveRider,Engines,Inboard Engines,12975.08
+123,Premium Fish Finders Model 123,OceanPro,Navigation,Fish Finders,51603.2
+124,Elite Safety Kits Model 124,CoastalCraft,Safety,Safety Kits,60447.99
+125,Advanced Rods Model 125,AquaMarine,Fishing,Rods,22006.78
+126,Classic Marine Lights Model 126,BlueWave,Accessories,Marine Lights,115905.04
+127,Compact Pontoon Boats Model 127,OceanPro,Boats,Pontoon Boats,131254.7
+128,Pro Inboard Engines Model 128,Nautica,Engines,Inboard Engines,5529.46
+129,Elite GPS Model 129,OceanPro,Navigation,GPS,130797.91
+130,Classic Life Rafts Model 130,SeaQuest,Safety,Life Rafts,32916.19
+131,Classic Rods Model 131,WaveRider,Fishing,Rods,34487.03
+132,Elite Marine Lights Model 132,AquaMarine,Accessories,Marine Lights,10800.23
+133,Premium Speed Boats Model 133,SeaQuest,Boats,Speed Boats,29225.95
+134,Elite Electric Engines Model 134,CoastalCraft,Engines,Electric Engines,57583.65
+135,Elite Radars Model 135,Nautica,Navigation,Radars,83416.2
+136,Classic Safety Kits Model 136,CoastalCraft,Safety,Safety Kits,104614.0
+137,Classic Rods Model 137,CoastalCraft,Fishing,Rods,78751.71
+138,Classic Marine Lights Model 138,MarinaTech,Accessories,Marine Lights,42297.82
+139,Compact Fishing Boats Model 139,OceanPro,Boats,Fishing Boats,111216.93
+140,Advanced Electric Engines Model 140,SeaQuest,Engines,Electric Engines,113163.14
+141,Premium Radars Model 141,Nautica,Navigation,Radars,128783.06
+142,Pro Safety Kits Model 142,OceanPro,Safety,Safety Kits,11369.35
+143,Premium Tackle Model 143,OceanPro,Fishing,Tackle,129514.54
+144,Compact Anchors Model 144,WaveRider,Accessories,Anchors,34851.18
+145,Pro Sailboats Model 145,SeaQuest,Boats,Sailboats,117966.92
+146,Classic Inboard Engines Model 146,SeaQuest,Engines,Inboard Engines,132164.02
+147,Classic GPS Model 147,CoastalCraft,Navigation,GPS,10818.78
+148,Advanced Life Jackets Model 148,MarinaTech,Safety,Life Jackets,30324.02
+149,Pro Rods Model 149,BlueWave,Fishing,Rods,17056.34
+150,Elite Anchors Model 150,SeaQuest,Accessories,Anchors,48240.51
+151,Premium Pontoon Boats Model 151,MarinaTech,Boats,Pontoon Boats,39606.88
+152,Classic Outboard Engines Model 152,SeaQuest,Engines,Outboard Engines,145028.45
+153,Premium Radars Model 153,CoastalCraft,Navigation,Radars,54817.14
+154,Pro Life Jackets Model 154,CoastalCraft,Safety,Life Jackets,88832.66
+155,Premium Reels Model 155,MarinaTech,Fishing,Reels,111313.64
+156,Pro Marine Lights Model 156,BlueWave,Accessories,Marine Lights,46915.21
+157,Advanced Fishing Boats Model 157,BlueWave,Boats,Fishing Boats,42678.6
+158,Advanced Outboard Engines Model 158,BlueWave,Engines,Outboard Engines,79491.08
+159,Premium Radars Model 159,SeaQuest,Navigation,Radars,90157.1
+160,Elite Life Jackets Model 160,WaveRider,Safety,Life Jackets,59702.27
+161,Elite Tackle Model 161,AquaMarine,Fishing,Tackle,49365.95
+162,Premium Anchors Model 162,OceanPro,Accessories,Anchors,144162.7
+163,Pro Pontoon Boats Model 163,BlueWave,Boats,Pontoon Boats,106183.92
+164,Compact Outboard Engines Model 164,WaveRider,Engines,Outboard Engines,107859.48
+165,Elite Radars Model 165,OceanPro,Navigation,Radars,61286.25
+166,Advanced Life Rafts Model 166,Nautica,Safety,Life Rafts,123282.81
+167,Premium Reels Model 167,AquaMarine,Fishing,Reels,12301.39
+168,Classic Covers Model 168,AquaMarine,Accessories,Covers,105652.22
+169,Advanced Speed Boats Model 169,SeaQuest,Boats,Speed Boats,41388.47
+170,Premium Electric Engines Model 170,AquaMarine,Engines,Electric Engines,141690.05
+171,Premium Fish Finders Model 171,MarinaTech,Navigation,Fish Finders,136898.34
+172,Elite Life Rafts Model 172,OceanPro,Safety,Life Rafts,130007.33
+173,Premium Rods Model 173,Nautica,Fishing,Rods,8253.98
+174,Premium Marine Lights Model 174,OceanPro,Accessories,Marine Lights,41648.26
+175,Classic Sailboats Model 175,Nautica,Boats,Sailboats,29173.44
+176,Advanced Electric Engines Model 176,CoastalCraft,Engines,Electric Engines,128368.22
+177,Classic Fish Finders Model 177,WaveRider,Navigation,Fish Finders,98214.53
+178,Compact Life Rafts Model 178,CoastalCraft,Safety,Life Rafts,75380.1
+179,Classic Reels Model 179,CoastalCraft,Fishing,Reels,63976.48
+180,Compact Anchors Model 180,WaveRider,Accessories,Anchors,34188.89
+181,Elite Speed Boats Model 181,Nautica,Boats,Speed Boats,65930.35
+182,Elite Inboard Engines Model 182,CoastalCraft,Engines,Inboard Engines,110426.12
+183,Compact Fish Finders Model 183,AquaMarine,Navigation,Fish Finders,106261.85
+184,Elite Life Rafts Model 184,Nautica,Safety,Life Rafts,7511.03
+185,Elite Reels Model 185,BlueWave,Fishing,Reels,97368.47
+186,Elite Covers Model 186,CoastalCraft,Accessories,Covers,139546.23
+187,Compact Sailboats Model 187,MarinaTech,Boats,Sailboats,142727.07
+188,Pro Electric Engines Model 188,MarinaTech,Engines,Electric Engines,84954.63
+189,Advanced Radars Model 189,BlueWave,Navigation,Radars,86169.59
+190,Classic Life Jackets Model 190,WaveRider,Safety,Life Jackets,128165.62
+191,Classic Reels Model 191,CoastalCraft,Fishing,Reels,125174.05
+192,Premium Anchors Model 192,BlueWave,Accessories,Anchors,125751.58
+193,Pro Fishing Boats Model 193,SeaQuest,Boats,Fishing Boats,115811.86
+194,Elite Inboard Engines Model 194,OceanPro,Engines,Inboard Engines,92098.8
+195,Elite GPS Model 195,SeaQuest,Navigation,GPS,78043.69
+196,Elite Life Rafts Model 196,CoastalCraft,Safety,Life Rafts,31150.42
+197,Classic Rods Model 197,Nautica,Fishing,Rods,111682.47
+198,Premium Anchors Model 198,SeaQuest,Accessories,Anchors,143387.86
+199,Classic Fishing Boats Model 199,OceanPro,Boats,Fishing Boats,98667.39
+200,Pro Electric Engines Model 200,BlueWave,Engines,Electric Engines,17001.69
+201,Premium GPS Model 201,MarinaTech,Navigation,GPS,36380.86
+202,Compact Safety Kits Model 202,CoastalCraft,Safety,Safety Kits,10324.55
+203,Pro Rods Model 203,Nautica,Fishing,Rods,18817.8
+204,Compact Covers Model 204,BlueWave,Accessories,Covers,46110.3
+205,Premium Sailboats Model 205,CoastalCraft,Boats,Sailboats,105488.29
+206,Compact Outboard Engines Model 206,AquaMarine,Engines,Outboard Engines,17060.41
+207,Elite Radars Model 207,WaveRider,Navigation,Radars,69394.29
+208,Pro Life Rafts Model 208,WaveRider,Safety,Life Rafts,94072.73
+209,Classic Tackle Model 209,OceanPro,Fishing,Tackle,142965.65
+210,Compact Anchors Model 210,SeaQuest,Accessories,Anchors,117077.34
+211,Classic Fishing Boats Model 211,Nautica,Boats,Fishing Boats,84342.88
+212,Premium Electric Engines Model 212,BlueWave,Engines,Electric Engines,110945.97
+213,Compact Fish Finders Model 213,BlueWave,Navigation,Fish Finders,21485.41
+214,Pro Safety Kits Model 214,CoastalCraft,Safety,Safety Kits,133822.33
+215,Elite Rods Model 215,SeaQuest,Fishing,Rods,116760.67
+216,Classic Marine Lights Model 216,WaveRider,Accessories,Marine Lights,40979.19
+217,Classic Pontoon Boats Model 217,AquaMarine,Boats,Pontoon Boats,23960.55
+218,Premium Inboard Engines Model 218,AquaMarine,Engines,Inboard Engines,137525.71
+219,Pro GPS Model 219,Nautica,Navigation,GPS,133888.53
+220,Compact Life Jackets Model 220,Nautica,Safety,Life Jackets,7526.29
+221,Advanced Rods Model 221,OceanPro,Fishing,Rods,21474.62
+222,Classic Anchors Model 222,OceanPro,Accessories,Anchors,136276.95
+223,Classic Pontoon Boats Model 223,Nautica,Boats,Pontoon Boats,124247.63
+224,Pro Outboard Engines Model 224,SeaQuest,Engines,Outboard Engines,72538.49
+225,Pro Fish Finders Model 225,BlueWave,Navigation,Fish Finders,89896.86
+226,Pro Life Jackets Model 226,AquaMarine,Safety,Life Jackets,14784.63
+227,Classic Reels Model 227,MarinaTech,Fishing,Reels,17085.38
+228,Pro Anchors Model 228,OceanPro,Accessories,Anchors,74242.15
+229,Compact Sailboats Model 229,Nautica,Boats,Sailboats,132744.73
+230,Classic Electric Engines Model 230,AquaMarine,Engines,Electric Engines,76002.39
+231,Advanced Fish Finders Model 231,AquaMarine,Navigation,Fish Finders,128254.79
+232,Elite Safety Kits Model 232,SeaQuest,Safety,Safety Kits,95484.28
+233,Premium Rods Model 233,CoastalCraft,Fishing,Rods,20007.79
+234,Pro Anchors Model 234,WaveRider,Accessories,Anchors,41834.74
+235,Compact Sailboats Model 235,Nautica,Boats,Sailboats,47172.52
+236,Advanced Inboard Engines Model 236,MarinaTech,Engines,Inboard Engines,5076.12
+237,Pro Fish Finders Model 237,BlueWave,Navigation,Fish Finders,62099.34
+238,Elite Life Rafts Model 238,OceanPro,Safety,Life Rafts,79553.31
+239,Classic Tackle Model 239,WaveRider,Fishing,Tackle,72628.92
+240,Pro Marine Lights Model 240,CoastalCraft,Accessories,Marine Lights,75979.45
+241,Compact Fishing Boats Model 241,WaveRider,Boats,Fishing Boats,54795.28
+242,Advanced Electric Engines Model 242,BlueWave,Engines,Electric Engines,143870.93
+243,Premium GPS Model 243,Nautica,Navigation,GPS,120922.74
+244,Advanced Safety Kits Model 244,CoastalCraft,Safety,Safety Kits,88612.71
+245,Advanced Tackle Model 245,MarinaTech,Fishing,Tackle,36640.26
+246,Elite Covers Model 246,MarinaTech,Accessories,Covers,46539.84
+247,Premium Pontoon Boats Model 247,WaveRider,Boats,Pontoon Boats,116296.94
+248,Premium Inboard Engines Model 248,SeaQuest,Engines,Inboard Engines,144756.65
+249,Advanced GPS Model 249,WaveRider,Navigation,GPS,83985.56
+250,Pro Life Rafts Model 250,MarinaTech,Safety,Life Rafts,91821.09
+251,Premium Rods Model 251,Nautica,Fishing,Rods,107508.49
+252,Pro Anchors Model 252,SeaQuest,Accessories,Anchors,27536.91
+253,Advanced Fishing Boats Model 253,CoastalCraft,Boats,Fishing Boats,112714.16
+254,Classic Inboard Engines Model 254,BlueWave,Engines,Inboard Engines,42799.48
+255,Premium Fish Finders Model 255,OceanPro,Navigation,Fish Finders,140210.52
+256,Compact Life Jackets Model 256,Nautica,Safety,Life Jackets,133468.12
+257,Advanced Reels Model 257,MarinaTech,Fishing,Reels,33044.29
+258,Classic Covers Model 258,WaveRider,Accessories,Covers,37629.92
+259,Elite Pontoon Boats Model 259,MarinaTech,Boats,Pontoon Boats,66380.63
+260,Premium Outboard Engines Model 260,CoastalCraft,Engines,Outboard Engines,56137.14
+261,Premium Fish Finders Model 261,WaveRider,Navigation,Fish Finders,103050.03
+262,Compact Life Rafts Model 262,BlueWave,Safety,Life Rafts,114461.25
+263,Advanced Rods Model 263,MarinaTech,Fishing,Rods,136796.67
+264,Advanced Covers Model 264,Nautica,Accessories,Covers,41258.34
+265,Classic Sailboats Model 265,Nautica,Boats,Sailboats,51026.13
+266,Elite Electric Engines Model 266,BlueWave,Engines,Electric Engines,14849.64
+267,Pro Fish Finders Model 267,WaveRider,Navigation,Fish Finders,110942.23
+268,Advanced Life Jackets Model 268,Nautica,Safety,Life Jackets,64355.66
+269,Compact Tackle Model 269,SeaQuest,Fishing,Tackle,99456.15
+270,Premium Marine Lights Model 270,CoastalCraft,Accessories,Marine Lights,107475.13
+271,Advanced Pontoon Boats Model 271,MarinaTech,Boats,Pontoon Boats,136707.2
+272,Classic Inboard Engines Model 272,SeaQuest,Engines,Inboard Engines,106347.42
+273,Elite GPS Model 273,SeaQuest,Navigation,GPS,17687.91
+274,Advanced Life Jackets Model 274,WaveRider,Safety,Life Jackets,149261.01
+275,Premium Tackle Model 275,AquaMarine,Fishing,Tackle,81456.75
+276,Compact Marine Lights Model 276,Nautica,Accessories,Marine Lights,42762.25
+277,Elite Pontoon Boats Model 277,OceanPro,Boats,Pontoon Boats,20464.01
+278,Premium Outboard Engines Model 278,WaveRider,Engines,Outboard Engines,42773.17
+279,Pro Fish Finders Model 279,SeaQuest,Navigation,Fish Finders,93241.25
+280,Premium Life Rafts Model 280,BlueWave,Safety,Life Rafts,116337.82
+281,Premium Tackle Model 281,MarinaTech,Fishing,Tackle,127531.39
+282,Classic Marine Lights Model 282,MarinaTech,Accessories,Marine Lights,12716.91
+283,Compact Sailboats Model 283,MarinaTech,Boats,Sailboats,119148.3
+284,Elite Outboard Engines Model 284,SeaQuest,Engines,Outboard Engines,136287.76
+285,Premium Radars Model 285,WaveRider,Navigation,Radars,140400.93
+286,Advanced Safety Kits Model 286,BlueWave,Safety,Safety Kits,44069.46
+287,Pro Tackle Model 287,WaveRider,Fishing,Tackle,58737.64
+288,Elite Anchors Model 288,CoastalCraft,Accessories,Anchors,47711.76
+289,Compact Sailboats Model 289,MarinaTech,Boats,Sailboats,149352.33
+290,Premium Inboard Engines Model 290,Nautica,Engines,Inboard Engines,5393.69
+291,Compact Radars Model 291,OceanPro,Navigation,Radars,133228.57
+292,Advanced Safety Kits Model 292,WaveRider,Safety,Safety Kits,90092.04
+293,Elite Rods Model 293,MarinaTech,Fishing,Rods,133961.92
+294,Pro Marine Lights Model 294,MarinaTech,Accessories,Marine Lights,129125.09
+295,Classic Speed Boats Model 295,AquaMarine,Boats,Speed Boats,19985.59
+296,Advanced Inboard Engines Model 296,WaveRider,Engines,Inboard Engines,57168.08
+297,Pro GPS Model 297,SeaQuest,Navigation,GPS,42538.71
+298,Pro Safety Kits Model 298,AquaMarine,Safety,Safety Kits,115727.3
+299,Premium Rods Model 299,OceanPro,Fishing,Rods,137997.05
+300,Premium Marine Lights Model 300,CoastalCraft,Accessories,Marine Lights,5579.38
+301,Advanced Speed Boats Model 301,WaveRider,Boats,Speed Boats,26091.54
+302,Advanced Outboard Engines Model 302,SeaQuest,Engines,Outboard Engines,29589.19
+303,Compact Fish Finders Model 303,WaveRider,Navigation,Fish Finders,69941.9
+304,Classic Life Rafts Model 304,MarinaTech,Safety,Life Rafts,64253.24
+305,Classic Rods Model 305,SeaQuest,Fishing,Rods,77486.93
+306,Compact Marine Lights Model 306,OceanPro,Accessories,Marine Lights,123696.44
+307,Compact Fishing Boats Model 307,WaveRider,Boats,Fishing Boats,61532.41
+308,Compact Electric Engines Model 308,SeaQuest,Engines,Electric Engines,106030.67
+309,Advanced GPS Model 309,OceanPro,Navigation,GPS,12565.75
+310,Advanced Safety Kits Model 310,OceanPro,Safety,Safety Kits,104511.59
+311,Advanced Tackle Model 311,WaveRider,Fishing,Tackle,99514.43
+312,Compact Anchors Model 312,BlueWave,Accessories,Anchors,118891.19
+313,Elite Sailboats Model 313,AquaMarine,Boats,Sailboats,16606.05
+314,Advanced Inboard Engines Model 314,MarinaTech,Engines,Inboard Engines,118358.77
+315,Premium Fish Finders Model 315,CoastalCraft,Navigation,Fish Finders,30629.85
+316,Advanced Life Jackets Model 316,CoastalCraft,Safety,Life Jackets,81935.25
+317,Compact Tackle Model 317,AquaMarine,Fishing,Tackle,49407.21
+318,Compact Covers Model 318,MarinaTech,Accessories,Covers,57230.3
+319,Elite Fishing Boats Model 319,MarinaTech,Boats,Fishing Boats,122509.57
+320,Classic Electric Engines Model 320,CoastalCraft,Engines,Electric Engines,126559.71
+321,Elite Fish Finders Model 321,WaveRider,Navigation,Fish Finders,13900.68
+322,Advanced Life Jackets Model 322,SeaQuest,Safety,Life Jackets,133466.19
+323,Advanced Tackle Model 323,CoastalCraft,Fishing,Tackle,96621.92
+324,Classic Covers Model 324,SeaQuest,Accessories,Covers,41936.06
+325,Classic Speed Boats Model 325,CoastalCraft,Boats,Speed Boats,138982.87
+326,Pro Inboard Engines Model 326,BlueWave,Engines,Inboard Engines,119915.44
+327,Advanced Radars Model 327,BlueWave,Navigation,Radars,149478.33
+328,Pro Life Jackets Model 328,MarinaTech,Safety,Life Jackets,104045.03
+329,Premium Tackle Model 329,SeaQuest,Fishing,Tackle,67742.48
+330,Elite Marine Lights Model 330,CoastalCraft,Accessories,Marine Lights,85199.98
+331,Compact Fishing Boats Model 331,AquaMarine,Boats,Fishing Boats,31071.21
+332,Pro Inboard Engines Model 332,CoastalCraft,Engines,Inboard Engines,134662.0
+333,Pro Fish Finders Model 333,AquaMarine,Navigation,Fish Finders,144487.75
+334,Pro Safety Kits Model 334,SeaQuest,Safety,Safety Kits,28046.28
+335,Compact Tackle Model 335,SeaQuest,Fishing,Tackle,9296.74
+336,Classic Marine Lights Model 336,BlueWave,Accessories,Marine Lights,61830.65
+337,Pro Sailboats Model 337,MarinaTech,Boats,Sailboats,120728.18
+338,Advanced Outboard Engines Model 338,AquaMarine,Engines,Outboard Engines,58152.74
+339,Elite Fish Finders Model 339,OceanPro,Navigation,Fish Finders,61774.1
+340,Classic Life Jackets Model 340,CoastalCraft,Safety,Life Jackets,123743.67
+341,Elite Rods Model 341,AquaMarine,Fishing,Rods,78295.54
+342,Compact Marine Lights Model 342,Nautica,Accessories,Marine Lights,122046.77
+343,Classic Speed Boats Model 343,CoastalCraft,Boats,Speed Boats,33737.6
+344,Classic Inboard Engines Model 344,AquaMarine,Engines,Inboard Engines,92100.65
+345,Advanced Radars Model 345,BlueWave,Navigation,Radars,106837.77
+346,Pro Life Jackets Model 346,SeaQuest,Safety,Life Jackets,10025.69
+347,Premium Reels Model 347,CoastalCraft,Fishing,Reels,58665.81
+348,Elite Covers Model 348,AquaMarine,Accessories,Covers,97163.79
+349,Classic Speed Boats Model 349,Nautica,Boats,Speed Boats,110899.26
+350,Advanced Inboard Engines Model 350,WaveRider,Engines,Inboard Engines,5167.92
+351,Elite Radars Model 351,Nautica,Navigation,Radars,49487.56
+352,Elite Life Jackets Model 352,AquaMarine,Safety,Life Jackets,137018.09
+353,Pro Reels Model 353,MarinaTech,Fishing,Reels,109384.04
+354,Advanced Covers Model 354,Nautica,Accessories,Covers,27900.28
+355,Premium Sailboats Model 355,OceanPro,Boats,Sailboats,15433.83
+356,Compact Outboard Engines Model 356,Nautica,Engines,Outboard Engines,140470.92
+357,Classic Radars Model 357,MarinaTech,Navigation,Radars,129709.71
+358,Compact Life Rafts Model 358,WaveRider,Safety,Life Rafts,126052.47
+359,Pro Tackle Model 359,CoastalCraft,Fishing,Tackle,134279.96
+360,Compact Anchors Model 360,AquaMarine,Accessories,Anchors,113291.4
+361,Premium Fishing Boats Model 361,MarinaTech,Boats,Fishing Boats,15685.56
+362,Classic Electric Engines Model 362,CoastalCraft,Engines,Electric Engines,129201.08
+363,Advanced Radars Model 363,AquaMarine,Navigation,Radars,34445.76
+364,Classic Safety Kits Model 364,Nautica,Safety,Safety Kits,77049.47
+365,Premium Tackle Model 365,WaveRider,Fishing,Tackle,64994.74
+366,Elite Anchors Model 366,SeaQuest,Accessories,Anchors,144191.61
+367,Pro Fishing Boats Model 367,SeaQuest,Boats,Fishing Boats,45821.35
+368,Classic Outboard Engines Model 368,BlueWave,Engines,Outboard Engines,67443.27
+369,Pro Fish Finders Model 369,MarinaTech,Navigation,Fish Finders,99438.71
+370,Elite Safety Kits Model 370,MarinaTech,Safety,Safety Kits,26460.49
+371,Elite Tackle Model 371,BlueWave,Fishing,Tackle,136781.92
+372,Premium Marine Lights Model 372,BlueWave,Accessories,Marine Lights,29379.41
+373,Advanced Fishing Boats Model 373,OceanPro,Boats,Fishing Boats,26132.21
+374,Premium Electric Engines Model 374,BlueWave,Engines,Electric Engines,135382.69
+375,Classic GPS Model 375,MarinaTech,Navigation,GPS,110424.67
+376,Elite Safety Kits Model 376,CoastalCraft,Safety,Safety Kits,129651.19
+377,Advanced Tackle Model 377,OceanPro,Fishing,Tackle,26916.49
+378,Classic Covers Model 378,AquaMarine,Accessories,Covers,110301.92
+379,Compact Speed Boats Model 379,AquaMarine,Boats,Speed Boats,86306.76
